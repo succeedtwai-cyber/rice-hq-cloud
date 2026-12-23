@@ -56,6 +56,7 @@ rice-hq-cloud/
 ├── pyproject.toml
 ├── docs/
 │   ├── vendor-policies.md        # 三家資料政策查核結果（Blocking Gate 產物）
+│   ├── mock-contract-diffs.md    # Mock 與真實 API 契約差異登記（§11.5）
 │   └── changelog.md              # 版本修改紀錄
 ├── config/
 │   ├── meeting.example.yaml      # 型號、輪次、字數/Token 上限、預算（總/供應商/輪/呼叫）
